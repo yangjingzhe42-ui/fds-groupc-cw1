@@ -1,0 +1,4 @@
+method,rule,false alarms (months 1-6),detections (months 7-12),first detection month
+"KS, raw reference values",p < 0.05,1,6,7
+"KS, bin counts only",statistic > 0.115,0,5,7
+"PSI, bin counts",PSI > 0.1,0,5,7

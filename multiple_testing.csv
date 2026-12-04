@@ -1,0 +1,4 @@
+features,uncorrected FWER,theoretical FWER,Bonferroni FWER,mean false alarms (uncorrected),mean false alarms (Bonferroni)
+1,0.05,0.050000000000000044,0.05,0.05,0.05
+5,0.235,0.22621906250000023,0.05,0.25,0.055
+20,0.645,0.6415140775914581,0.05,0.985,0.06

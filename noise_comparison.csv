@@ -1,0 +1,3 @@
+reference release,false alarm rate,detection rate
+Exact counts,0.013333333333333334,0.8116666666666666
+Noisy counts (epsilon 0.1),0.09333333333333334,0.8325

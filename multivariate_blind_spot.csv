@@ -1,0 +1,4 @@
+scenario,KS X1,KS X2,PSI X1,PSI X2,Joint chi-square
+Correlation 0 -> 0.8,0.05,0.05,0.025,0.03,1.0
+Mean +6 in X1,1.0,0.06,1.0,0.02,1.0
+No change,0.05,0.06,0.025,0.02,0.035
